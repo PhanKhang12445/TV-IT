@@ -38,6 +38,15 @@
    ```
 3. If you want me to push directly, provide the repository URL and ensure your local Git auth is available.
 
+## How to save future chat history
+
+Use the helper scripts in the `scripts/` folder to append chat entries to this file with a timestamp.
+
+- PowerShell: `./scripts/log-chat.ps1 -Message "Your chat text here"`
+- Shell: `./scripts/log-chat.sh "Your chat text here"`
+
+Then commit `CHAT_HISTORY.md` to preserve the conversation in git.
+
 ## Conversation Log
 - User requested a React + Spring Boot + PostgreSQL + OpenAI/Gemini project scaffold.
 - I inspected existing backend and frontend files.
