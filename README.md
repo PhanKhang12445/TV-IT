@@ -20,3 +20,4 @@ Set environment variables for AI providers in the backend service:
 - `AI_PROVIDER`: `openai` or `gemini` (defaults to `openai`)
 
 The frontend includes a provider selector, and the backend saves each prompt/result to PostgreSQL. You can also specify the provider per-request by sending JSON `{ "prompt": "...", "provider": "gemini" }` to `/api/ai`.
+# TV-IT
