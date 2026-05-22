@@ -20,7 +20,7 @@ services:
       OPENAI_API_KEY: ${OPENAI_API_KEY}
       GEMINI_API_KEY: ${GEMINI_API_KEY}
       GEMINI_API_URL: ${GEMINI_API_URL}
-      AI_PROVIDER: ${AI_PROVIDER:openai}
+          AI_PROVIDER: ${AI_PROVIDER:-openai}
     ports:
       - "8080:8080"
     depends_on:
